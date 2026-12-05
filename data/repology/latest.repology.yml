@@ -1,32 +1,30 @@
-- repo: scoop
-  subrepo: main
+- repo: stalix
+  srcname: bin/just
+  binname: bin/just
+  visiblename: bin/just
+  version: 1.59.0
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
+- repo: chocolatey
   binname: just
+  visiblename: just (Install)
+  version: 1.59.0
+  origversion: null
+  status: newest
+  summary: Just a command runner
+- repo: aerynos
+  srcname: just
   visiblename: just
   version: 1.59.0
   origversion: null
   status: newest
+  summary: just is a handy way to save and run project-specific commands.
   licenses:
     - CC0-1.0
-- repo: liguros_develop
-  srcname: dev-build/just
-  visiblename: dev-build/just
-  version: 1.57.0
-  origversion: null
-  status: legacy
-  summary: Just a command runner (with syntax inspired by 'make')
-  maintainers:
-    - joe@wt.gd
-    - proxy-maint@gentoo.org
-  licenses:
-    - CC0-1.0
-    - Apache-2.0
-    - BSD-2
-    - MIT
-    - MPL-2.0
-    - Unicode-3.0
-    - ZLIB
-  categories:
-    - dev-build
 - repo: alpine_3_18
   subrepo: community
   srcname: just
@@ -36,6 +34,455 @@
   origversion: 1.13.0-r0
   status: outdated
   summary: Just a command runner
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_18
+  subrepo: community
+  srcname: just
+  binname: just-bash-completion
+  visiblename: just-bash-completion
+  version: 1.13.0
+  origversion: 1.13.0-r0
+  status: outdated
+  summary: Bash completions for just
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_18
+  subrepo: community
+  srcname: just
+  binname: just-doc
+  visiblename: just-doc
+  version: 1.13.0
+  origversion: 1.13.0-r0
+  status: outdated
+  summary: Just a command runner (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_18
+  subrepo: community
+  srcname: just
+  binname: just-fish-completion
+  visiblename: just-fish-completion
+  version: 1.13.0
+  origversion: 1.13.0-r0
+  status: outdated
+  summary: Fish completions for just
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_18
+  subrepo: community
+  srcname: just
+  binname: just-zsh-completion
+  visiblename: just-zsh-completion
+  version: 1.13.0
+  origversion: 1.13.0-r0
+  status: outdated
+  summary: Zsh completions for just
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: crates_io
+  srcname: just
+  visiblename: just
+  version: 1.59.0
+  origversion: null
+  status: newest
+  summary: "\U0001F916 Just a command runner"
+- repo: alpine_3_19
+  subrepo: community
+  srcname: just
+  binname: just
+  visiblename: just
+  version: 1.16.0
+  origversion: 1.16.0-r0
+  status: outdated
+  summary: Just a command runner
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: just
+  binname: just-bash-completion
+  visiblename: just-bash-completion
+  version: 1.16.0
+  origversion: 1.16.0-r0
+  status: outdated
+  summary: Bash completions for just
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: just
+  binname: just-doc
+  visiblename: just-doc
+  version: 1.16.0
+  origversion: 1.16.0-r0
+  status: outdated
+  summary: Just a command runner (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: just
+  binname: just-fish-completion
+  visiblename: just-fish-completion
+  version: 1.16.0
+  origversion: 1.16.0-r0
+  status: outdated
+  summary: Fish completions for just
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: just
+  binname: just-zsh-completion
+  visiblename: just-zsh-completion
+  version: 1.16.0
+  origversion: 1.16.0-r0
+  status: outdated
+  summary: Zsh completions for just
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: just
+  binname: just
+  visiblename: just
+  version: 1.26.0
+  origversion: 1.26.0-r0
+  status: outdated
+  summary: Just a command runner
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: just
+  binname: just-bash-completion
+  visiblename: just-bash-completion
+  version: 1.26.0
+  origversion: 1.26.0-r0
+  status: outdated
+  summary: Bash completions for just
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: just
+  binname: just-doc
+  visiblename: just-doc
+  version: 1.26.0
+  origversion: 1.26.0-r0
+  status: outdated
+  summary: Just a command runner (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: just
+  binname: just-fish-completion
+  visiblename: just-fish-completion
+  version: 1.26.0
+  origversion: 1.26.0-r0
+  status: outdated
+  summary: Fish completions for just
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: just
+  binname: just-zsh-completion
+  visiblename: just-zsh-completion
+  version: 1.26.0
+  origversion: 1.26.0-r0
+  status: outdated
+  summary: Zsh completions for just
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: just
+  binname: just
+  visiblename: just
+  version: 1.37.0
+  origversion: 1.37.0-r0
+  status: outdated
+  summary: Just a command runner
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: just
+  binname: just-bash-completion
+  visiblename: just-bash-completion
+  version: 1.37.0
+  origversion: 1.37.0-r0
+  status: outdated
+  summary: Bash completions for just
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: just
+  binname: just-doc
+  visiblename: just-doc
+  version: 1.37.0
+  origversion: 1.37.0-r0
+  status: outdated
+  summary: Just a command runner (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: just
+  binname: just-fish-completion
+  visiblename: just-fish-completion
+  version: 1.37.0
+  origversion: 1.37.0-r0
+  status: outdated
+  summary: Fish completions for just
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: just
+  binname: just-zsh-completion
+  visiblename: just-zsh-completion
+  version: 1.37.0
+  origversion: 1.37.0-r0
+  status: outdated
+  summary: Zsh completions for just
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: just
+  binname: just
+  visiblename: just
+  version: 1.40.0
+  origversion: 1.40.0-r0
+  status: outdated
+  summary: Just a command runner
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: just
+  binname: just-bash-completion
+  visiblename: just-bash-completion
+  version: 1.40.0
+  origversion: 1.40.0-r0
+  status: outdated
+  summary: Bash completions for just
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: just
+  binname: just-doc
+  visiblename: just-doc
+  version: 1.40.0
+  origversion: 1.40.0-r0
+  status: outdated
+  summary: Just a command runner (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: just
+  binname: just-fish-completion
+  visiblename: just-fish-completion
+  version: 1.40.0
+  origversion: 1.40.0-r0
+  status: outdated
+  summary: Fish completions for just
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: just
+  binname: just-zsh-completion
+  visiblename: just-zsh-completion
+  version: 1.40.0
+  origversion: 1.40.0-r0
+  status: outdated
+  summary: Zsh completions for just
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: just
+  binname: just
+  visiblename: just
+  version: 1.43.1
+  origversion: 1.43.1-r0
+  status: outdated
+  summary: Just a command runner
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: just
+  binname: just-bash-completion
+  visiblename: just-bash-completion
+  version: 1.43.1
+  origversion: 1.43.1-r0
+  status: outdated
+  summary: Bash completions for just
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: just
+  binname: just-doc
+  visiblename: just-doc
+  version: 1.43.1
+  origversion: 1.43.1-r0
+  status: outdated
+  summary: Just a command runner (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: just
+  binname: just-fish-completion
+  visiblename: just-fish-completion
+  version: 1.43.1
+  origversion: 1.43.1-r0
+  status: outdated
+  summary: Fish completions for just
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: just
+  binname: just-zsh-completion
+  visiblename: just-zsh-completion
+  version: 1.43.1
+  origversion: 1.43.1-r0
+  status: outdated
+  summary: Zsh completions for just
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: just
+  binname: just
+  visiblename: just
+  version: 1.48.1
+  origversion: 1.48.1-r0
+  status: outdated
+  summary: Just a command runner
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: just
+  binname: just-bash-completion
+  visiblename: just-bash-completion
+  version: 1.48.1
+  origversion: 1.48.1-r0
+  status: outdated
+  summary: Bash completions for just
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: just
+  binname: just-doc
+  visiblename: just-doc
+  version: 1.48.1
+  origversion: 1.48.1-r0
+  status: outdated
+  summary: Just a command runner (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: just
+  binname: just-fish-completion
+  visiblename: just-fish-completion
+  version: 1.48.1
+  origversion: 1.48.1-r0
+  status: outdated
+  summary: Fish completions for just
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - CC0-1.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: just
+  binname: just-zsh-completion
+  visiblename: just-zsh-completion
+  version: 1.48.1
+  origversion: 1.48.1-r0
+  status: outdated
+  summary: Zsh completions for just
   maintainers:
     - jakub@jirutka.cz
   licenses:
@@ -48,529 +495,6 @@
   version: 1.59.0
   origversion: 1.59.0-r0
   status: newest
-  summary: Just a command runner
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: just
-  binname: just-bash-completion
-  visiblename: just-bash-completion
-  version: 1.48.1
-  origversion: 1.48.1-r0
-  status: outdated
-  summary: Bash completions for just
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: aerynos
-  srcname: just
-  visiblename: just
-  version: 1.59.0
-  origversion: null
-  status: newest
-  summary: just is a handy way to save and run project-specific commands.
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_17
-  subrepo: community
-  srcname: just
-  binname: just
-  visiblename: just
-  version: 1.8.0
-  origversion: 1.8.0-r0
-  status: outdated
-  summary: Just a command runner
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_17
-  subrepo: community
-  srcname: just
-  binname: just-zsh-completion
-  visiblename: just-zsh-completion
-  version: 1.8.0
-  origversion: 1.8.0-r0
-  status: outdated
-  summary: Zsh completions for just
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_17
-  subrepo: community
-  srcname: just
-  binname: just-fish-completion
-  visiblename: just-fish-completion
-  version: 1.8.0
-  origversion: 1.8.0-r0
-  status: outdated
-  summary: Fish completions for just
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_17
-  subrepo: community
-  srcname: just
-  binname: just-bash-completion
-  visiblename: just-bash-completion
-  version: 1.8.0
-  origversion: 1.8.0-r0
-  status: outdated
-  summary: Bash completions for just
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_18
-  subrepo: community
-  srcname: just
-  binname: just-bash-completion
-  visiblename: just-bash-completion
-  version: 1.13.0
-  origversion: 1.13.0-r0
-  status: outdated
-  summary: Bash completions for just
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_18
-  subrepo: community
-  srcname: just
-  binname: just-doc
-  visiblename: just-doc
-  version: 1.13.0
-  origversion: 1.13.0-r0
-  status: outdated
-  summary: Just a command runner (documentation)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_18
-  subrepo: community
-  srcname: just
-  binname: just-fish-completion
-  visiblename: just-fish-completion
-  version: 1.13.0
-  origversion: 1.13.0-r0
-  status: outdated
-  summary: Fish completions for just
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_18
-  subrepo: community
-  srcname: just
-  binname: just-zsh-completion
-  visiblename: just-zsh-completion
-  version: 1.13.0
-  origversion: 1.13.0-r0
-  status: outdated
-  summary: Zsh completions for just
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: just
-  binname: just
-  visiblename: just
-  version: 1.16.0
-  origversion: 1.16.0-r0
-  status: outdated
-  summary: Just a command runner
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: just
-  binname: just-bash-completion
-  visiblename: just-bash-completion
-  version: 1.16.0
-  origversion: 1.16.0-r0
-  status: outdated
-  summary: Bash completions for just
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: just
-  binname: just-doc
-  visiblename: just-doc
-  version: 1.16.0
-  origversion: 1.16.0-r0
-  status: outdated
-  summary: Just a command runner (documentation)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: just
-  binname: just-fish-completion
-  visiblename: just-fish-completion
-  version: 1.16.0
-  origversion: 1.16.0-r0
-  status: outdated
-  summary: Fish completions for just
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: just
-  binname: just-zsh-completion
-  visiblename: just-zsh-completion
-  version: 1.16.0
-  origversion: 1.16.0-r0
-  status: outdated
-  summary: Zsh completions for just
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: just
-  binname: just
-  visiblename: just
-  version: 1.26.0
-  origversion: 1.26.0-r0
-  status: outdated
-  summary: Just a command runner
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: just
-  binname: just-bash-completion
-  visiblename: just-bash-completion
-  version: 1.26.0
-  origversion: 1.26.0-r0
-  status: outdated
-  summary: Bash completions for just
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: just
-  binname: just-doc
-  visiblename: just-doc
-  version: 1.48.1
-  origversion: 1.48.1-r0
-  status: outdated
-  summary: Just a command runner (documentation)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: just
-  binname: just-fish-completion
-  visiblename: just-fish-completion
-  version: 1.48.1
-  origversion: 1.48.1-r0
-  status: outdated
-  summary: Fish completions for just
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: just
-  binname: just-zsh-completion
-  visiblename: just-zsh-completion
-  version: 1.48.1
-  origversion: 1.48.1-r0
-  status: outdated
-  summary: Zsh completions for just
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: liguros_develop
-  srcname: dev-build/just
-  visiblename: dev-build/just
-  version: 1.58.0
-  origversion: null
-  status: legacy
-  summary: Just a command runner (with syntax inspired by 'make')
-  maintainers:
-    - joe@wt.gd
-    - proxy-maint@gentoo.org
-  licenses:
-    - CC0-1.0
-    - Apache-2.0
-    - BSD-2
-    - MIT
-    - MPL-2.0
-    - Unicode-3.0
-    - ZLIB
-  categories:
-    - dev-build
-- repo: alpine_3_20
-  subrepo: community
-  srcname: just
-  binname: just-doc
-  visiblename: just-doc
-  version: 1.26.0
-  origversion: 1.26.0-r0
-  status: outdated
-  summary: Just a command runner (documentation)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: just
-  binname: just-fish-completion
-  visiblename: just-fish-completion
-  version: 1.26.0
-  origversion: 1.26.0-r0
-  status: outdated
-  summary: Fish completions for just
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: just
-  binname: just-zsh-completion
-  visiblename: just-zsh-completion
-  version: 1.26.0
-  origversion: 1.26.0-r0
-  status: outdated
-  summary: Zsh completions for just
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: just
-  binname: just
-  visiblename: just
-  version: 1.37.0
-  origversion: 1.37.0-r0
-  status: outdated
-  summary: Just a command runner
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: just
-  binname: just-bash-completion
-  visiblename: just-bash-completion
-  version: 1.37.0
-  origversion: 1.37.0-r0
-  status: outdated
-  summary: Bash completions for just
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: just
-  binname: just-doc
-  visiblename: just-doc
-  version: 1.37.0
-  origversion: 1.37.0-r0
-  status: outdated
-  summary: Just a command runner (documentation)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: just
-  binname: just-fish-completion
-  visiblename: just-fish-completion
-  version: 1.37.0
-  origversion: 1.37.0-r0
-  status: outdated
-  summary: Fish completions for just
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: just
-  binname: just-zsh-completion
-  visiblename: just-zsh-completion
-  version: 1.37.0
-  origversion: 1.37.0-r0
-  status: outdated
-  summary: Zsh completions for just
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: just
-  binname: just
-  visiblename: just
-  version: 1.40.0
-  origversion: 1.40.0-r0
-  status: outdated
-  summary: Just a command runner
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: just
-  binname: just-bash-completion
-  visiblename: just-bash-completion
-  version: 1.40.0
-  origversion: 1.40.0-r0
-  status: outdated
-  summary: Bash completions for just
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: just
-  binname: just-doc
-  visiblename: just-doc
-  version: 1.40.0
-  origversion: 1.40.0-r0
-  status: outdated
-  summary: Just a command runner (documentation)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: just
-  binname: just-fish-completion
-  visiblename: just-fish-completion
-  version: 1.40.0
-  origversion: 1.40.0-r0
-  status: outdated
-  summary: Fish completions for just
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: just
-  binname: just-zsh-completion
-  visiblename: just-zsh-completion
-  version: 1.40.0
-  origversion: 1.40.0-r0
-  status: outdated
-  summary: Zsh completions for just
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: just
-  binname: just
-  visiblename: just
-  version: 1.43.1
-  origversion: 1.43.1-r0
-  status: outdated
-  summary: Just a command runner
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: just
-  binname: just-bash-completion
-  visiblename: just-bash-completion
-  version: 1.43.1
-  origversion: 1.43.1-r0
-  status: outdated
-  summary: Bash completions for just
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: just
-  binname: just-doc
-  visiblename: just-doc
-  version: 1.43.1
-  origversion: 1.43.1-r0
-  status: outdated
-  summary: Just a command runner (documentation)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: just
-  binname: just-fish-completion
-  visiblename: just-fish-completion
-  version: 1.43.1
-  origversion: 1.43.1-r0
-  status: outdated
-  summary: Fish completions for just
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: just
-  binname: just-zsh-completion
-  visiblename: just-zsh-completion
-  version: 1.43.1
-  origversion: 1.43.1-r0
-  status: outdated
-  summary: Zsh completions for just
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - CC0-1.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: just
-  binname: just
-  visiblename: just
-  version: 1.48.1
-  origversion: 1.48.1-r0
-  status: outdated
   summary: Just a command runner
   maintainers:
     - jakub@jirutka.cz
@@ -772,20 +696,6 @@
   summary: Save and run commands from justfile (zsh completions)
   licenses:
     - CC0-1.0
-- repo: chocolatey
-  binname: just
-  visiblename: just (Install)
-  version: 1.59.0
-  origversion: null
-  status: newest
-  summary: Just a command runner
-- repo: crates_io
-  srcname: just
-  visiblename: just
-  version: 1.59.0
-  origversion: null
-  status: newest
-  summary: "\U0001F916 Just a command runner"
 - repo: debian_13
   subrepo: trixie/main
   srcname: rust-just
@@ -886,43 +796,6 @@
   version: 1.57.0
   origversion: 1.57.0-1.el10_3
   status: outdated
-  summary: Just a command runner
-  licenses:
-    - CC0-1.0
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: updates
-  srcname: rust-just
-  binnames:
-    - just
-    - rust-just-devel
-    - rust-just+default-devel
-    - rust-just-debuginfo
-    - rust-just-debugsource
-  visiblename: rust-just
-  version: 1.35.0
-  origversion: 1.35.0-1.fc39
-  status: outdated
-  summary: Just a command runner
-  licenses:
-    - CC0-1.0
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: release
-  srcname: rust-just
-  binnames:
-    - just
-    - rust-just-devel
-    - rust-just+default-devel
-    - rust-just+help4help2man-devel
-    - rust-just-debuginfo
-    - rust-just-debugsource
-  visiblename: rust-just
-  version: 1.14.0
-  origversion: 1.14.0-2.fc39
-  status: legacy
   summary: Just a command runner
   licenses:
     - CC0-1.0
@@ -1073,6 +946,19 @@
     - CC0-1.0
   categories:
     - Unspecified
+- repo: nix_stable_25_05
+  srcname: just
+  visiblename: just
+  version: 1.40.0
+  origversion: null
+  status: outdated
+  summary: Handy way to save and run project-specific commands
+  maintainers:
+    - xrelkd@github
+    - hello+nixpkgs@j-k.io
+    - xiaoyin_c@qq.com
+  licenses:
+    - CC0-1.0
 - repo: fedora_44
   subrepo: updates
   srcname: rust-just
@@ -1175,40 +1061,6 @@
     - yuri@freebsd.org
   categories:
     - deskutils
-- repo: msys2_msys2
-  subrepo: x86_64
-  srcname: just
-  binname: just
-  visiblename: just
-  version: 1.59.0
-  origversion: 1.59.0-1
-  status: newest
-  summary: A handy way to save and run project-specific commands
-  licenses:
-    - spdx:CC0-1.0
-- repo: msys2_ucrt64
-  srcname: mingw-w64-just
-  binname: mingw-w64-ucrt-x86_64-just
-  visiblename: mingw-w64-ucrt-x86_64-just
-  version: 1.59.0
-  origversion: 1.59.0-1
-  status: newest
-  summary: Just a command runner (mingw-w64)
-  licenses:
-    - spdx:CC0-1.0
-- repo: nix_stable_24_05
-  srcname: just
-  visiblename: just
-  version: 1.28.0
-  origversion: null
-  status: outdated
-  summary: A handy way to save and run project-specific commands
-  maintainers:
-    - xrelkd@github
-    - hello+nixpkgs@j-k.io
-    - happy.plan4249@valkor.net
-  licenses:
-    - CC0-1.0
 - repo: gentoo
   srcname: dev-build/just
   visiblename: dev-build/just
@@ -1269,6 +1121,42 @@
     - ZLIB
   categories:
     - dev-build
+- repo: nix_stable_25_11
+  srcname: just
+  visiblename: just
+  version: 1.43.1
+  origversion: null
+  status: outdated
+  summary: Handy way to save and run project-specific commands
+  maintainers:
+    - xrelkd@github
+    - hello+nixpkgs@j-k.io
+    - xiaoyin_c@qq.com
+  licenses:
+    - CC0-1.0
+- repo: nix_stable_26_05
+  srcname: just
+  visiblename: just
+  version: 1.51.0
+  origversion: null
+  status: outdated
+  summary: Handy way to save and run project-specific commands
+  maintainers:
+    - xrelkd@github
+    - hello+nixpkgs@j-k.io
+    - xiaoyin_c@qq.com
+  licenses:
+    - CC0-1.0
+- repo: spack
+  srcname: just
+  visiblename: just
+  version: 1.59.0
+  origversion: null
+  status: newest
+  maintainers:
+    - dando18@spack
+  licenses:
+    - CC0-1.0
 - repo: gentoo
   srcname: dev-build/just
   visiblename: dev-build/just
@@ -1326,44 +1214,6 @@
     - ncts@debian.org
   categories:
     - misc
-- repo: nix_stable_24_11
-  srcname: just
-  visiblename: just
-  version: 1.38.0
-  origversion: null
-  status: outdated
-  summary: Handy way to save and run project-specific commands
-  maintainers:
-    - xrelkd@github
-    - hello+nixpkgs@j-k.io
-  licenses:
-    - CC0-1.0
-- repo: nix_stable_25_05
-  srcname: just
-  visiblename: just
-  version: 1.40.0
-  origversion: null
-  status: outdated
-  summary: Handy way to save and run project-specific commands
-  maintainers:
-    - xrelkd@github
-    - hello+nixpkgs@j-k.io
-    - xiaoyin_c@qq.com
-  licenses:
-    - CC0-1.0
-- repo: nix_stable_25_11
-  srcname: just
-  visiblename: just
-  version: 1.43.1
-  origversion: null
-  status: outdated
-  summary: Handy way to save and run project-specific commands
-  maintainers:
-    - xrelkd@github
-    - hello+nixpkgs@j-k.io
-    - xiaoyin_c@qq.com
-  licenses:
-    - CC0-1.0
 - repo: liguros_stable
   srcname: dev-build/just
   visiblename: dev-build/just
@@ -1422,10 +1272,76 @@
     - ZLIB
   categories:
     - dev-build
+- repo: nix_stable_26_11
+  srcname: just
+  visiblename: just
+  version: 1.59.0
+  origversion: null
+  status: newest
+  summary: Handy way to save and run project-specific commands
+  maintainers:
+    - hello+nixpkgs@j-k.io
+    - xiaoyin_c@qq.com
+    - xrelkd@github
+  licenses:
+    - CC0-1.0
+- repo: nix_unstable
+  srcname: just
+  visiblename: just
+  version: 1.59.0
+  origversion: null
+  status: newest
+  summary: Handy way to save and run project-specific commands
+  maintainers:
+    - hello+nixpkgs@j-k.io
+    - xiaoyin_c@qq.com
+    - xrelkd@github
+  licenses:
+    - CC0-1.0
 - repo: liguros_develop
   srcname: dev-build/just
   visiblename: dev-build/just
   version: 1.55.1
+  origversion: null
+  status: legacy
+  summary: Just a command runner (with syntax inspired by 'make')
+  maintainers:
+    - joe@wt.gd
+    - proxy-maint@gentoo.org
+  licenses:
+    - CC0-1.0
+    - Apache-2.0
+    - BSD-2
+    - MIT
+    - MPL-2.0
+    - Unicode-3.0
+    - ZLIB
+  categories:
+    - dev-build
+- repo: liguros_develop
+  srcname: dev-build/just
+  visiblename: dev-build/just
+  version: 1.58.0
+  origversion: null
+  status: legacy
+  summary: Just a command runner (with syntax inspired by 'make')
+  maintainers:
+    - joe@wt.gd
+    - proxy-maint@gentoo.org
+  licenses:
+    - CC0-1.0
+    - Apache-2.0
+    - BSD-2
+    - MIT
+    - MPL-2.0
+    - Unicode-3.0
+    - ZLIB
+  categories:
+    - dev-build
+- repo: liguros_develop
+  srcname: dev-build/just
+  visiblename: dev-build/just
+  version: 1.57.0
   origversion: null
   status: legacy
   summary: Just a command runner (with syntax inspired by 'make')
@@ -1510,30 +1426,60 @@
   summary: Just a command runner (mingw-w64)
   licenses:
     - spdx:CC0-1.0
-- repo: nix_stable_26_05
+- repo: msys2_msys2
+  subrepo: x86_64
+  srcname: just
+  binname: just
+  visiblename: just
+  version: 1.59.0
+  origversion: 1.59.0-1
+  status: newest
+  summary: A handy way to save and run project-specific commands
+  licenses:
+    - spdx:CC0-1.0
+- repo: msys2_ucrt64
+  srcname: mingw-w64-just
+  binname: mingw-w64-ucrt-x86_64-just
+  visiblename: mingw-w64-ucrt-x86_64-just
+  version: 1.59.0
+  origversion: 1.59.0-1
+  status: newest
+  summary: Just a command runner (mingw-w64)
+  licenses:
+    - spdx:CC0-1.0
+- repo: nix_stable_24_05
   srcname: just
   visiblename: just
-  version: 1.51.0
+  version: 1.28.0
+  origversion: null
+  status: outdated
+  summary: A handy way to save and run project-specific commands
+  maintainers:
+    - xrelkd@github
+    - hello+nixpkgs@j-k.io
+    - happy.plan4249@valkor.net
+  licenses:
+    - CC0-1.0
+- repo: nix_stable_24_11
+  srcname: just
+  visiblename: just
+  version: 1.38.0
   origversion: null
   status: outdated
   summary: Handy way to save and run project-specific commands
   maintainers:
     - xrelkd@github
     - hello+nixpkgs@j-k.io
-    - xiaoyin_c@qq.com
   licenses:
     - CC0-1.0
-- repo: nix_unstable
+- repo: spack
   srcname: just
   visiblename: just
-  version: 1.59.0
+  version: master
   origversion: null
-  status: newest
-  summary: Handy way to save and run project-specific commands
+  status: rolling
   maintainers:
-    - hello+nixpkgs@j-k.io
-    - xiaoyin_c@qq.com
-    - xrelkd@github
+    - dando18@spack
   licenses:
     - CC0-1.0
 - repo: openbsd
@@ -1636,19 +1582,8 @@
     - (Apache-2.0 OR MIT) AND Unicode-DFS-2016 AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR MIT) AND (Apache-2.0 OR Apache-2.0 WITH LLVM-exception OR MIT) AND (MIT OR Unlicense) AND Apache-2.0 AND BSD-3-Clause AND CC0-1.0 AND MIT AND CC0-1.0 AND MPL-2.0
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: just
-  binname: just
-  visiblename: just
-  version: 1.59.0
-  origversion: 1.59.0-1
-  status: newest
-  summary: A handy way to save and run project-specific commands
-  licenses:
-    - CC0-1.0
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: rust-just
   binnames:
     - librust-just-dev
@@ -1663,7 +1598,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: rust-just
   binnames:
     - librust-just-dev
@@ -1753,6 +1688,15 @@
     - MIT
   categories:
     - Development/Other
+- repo: scoop
+  subrepo: main
+  binname: just
+  visiblename: just
+  version: 1.59.0
+  origversion: null
+  status: newest
+  licenses:
+    - CC0-1.0
 - repo: slackbuilds
   srcname: development/just
   visiblename: development/just
@@ -1791,37 +1735,6 @@
     - CC0-1.0
   categories:
     - debug
-- repo: spack
-  srcname: just
-  visiblename: just
-  version: master
-  origversion: null
-  status: rolling
-  maintainers:
-    - dando18@spack
-  licenses:
-    - CC0-1.0
-- repo: spack
-  srcname: just
-  visiblename: just
-  version: 1.59.0
-  origversion: null
-  status: newest
-  maintainers:
-    - dando18@spack
-  licenses:
-    - CC0-1.0
-- repo: stalix
-  srcname: bin/just
-  binname: bin/just
-  visiblename: bin/just
-  version: 1.59.0
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
 - repo: stalix_dev
   srcname: bin/just
   binname: bin/just
