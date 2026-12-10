@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 37,107 · **Forks**: 964 · **Open issues**: 1,504 · **Contributors**: 212
+- **Stars**: 37,132 · **Forks**: 966 · **Open issues**: 1,505 · **Contributors**: 212
 
 ## Totals (cumulative)
 
-- **Releases**: 147 · **Merged PRs**: 1843 · **Open PRs**: 0 · **Closed issues**: 1332 · **Open issues**: 172 · **Commits**: 2025
+- **Releases**: 147 · **Merged PRs**: 1843 · **Open PRs**: 0 · **Closed issues**: 1332 · **Open issues**: 173 · **Commits**: 2025
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 13 | 0 | 4 | 1 | 10 |
-| last60d | 2026-10-10 | 1 | 30 | 0 | 14 | 6 | 29 |
-| 90d | 2026-09-10 | 1 | 46 | 0 | 27 | 9 | 46 |
-| last180d | 2026-06-12 | 8 | 302 | 0 | 74 | 17 | 258 |
-| 360d | 2025-12-14 | 17 | 494 | 0 | 164 | 32 | 504 |
-| last720d | 2024-12-19 | 30 | 638 | 0 | 343 | 87 | 639 |
+| 30d | 2026-11-10 | 0 | 13 | 0 | 4 | 2 | 10 |
+| last60d | 2026-10-11 | 1 | 30 | 0 | 14 | 7 | 29 |
+| 90d | 2026-09-11 | 1 | 46 | 0 | 27 | 10 | 46 |
+| last180d | 2026-06-13 | 8 | 294 | 0 | 74 | 18 | 258 |
+| 360d | 2025-12-15 | 17 | 494 | 0 | 163 | 33 | 504 |
+| last720d | 2024-12-20 | 30 | 636 | 0 | 343 | 88 | 639 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for just lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:44:14Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:35:45Z._
