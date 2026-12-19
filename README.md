@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 37,129 · **Forks**: 974 · **Open issues**: 1,507 · **Contributors**: 212
+- **Stars**: 37,140 · **Forks**: 974 · **Open issues**: 1,507 · **Contributors**: 212
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 14 | 0 | 7 | 0 | 14 |
-| last60d | 2026-10-19 | 0 | 26 | 0 | 11 | 5 | 27 |
-| 90d | 2026-09-19 | 1 | 52 | 0 | 30 | 9 | 52 |
-| last180d | 2026-06-21 | 7 | 254 | 0 | 74 | 17 | 226 |
-| 360d | 2025-12-23 | 17 | 500 | 0 | 162 | 32 | 510 |
-| last720d | 2024-12-28 | 30 | 635 | 0 | 339 | 85 | 637 |
+| 30d | 2026-11-19 | 0 | 14 | 0 | 7 | 0 | 14 |
+| last60d | 2026-10-20 | 0 | 26 | 0 | 11 | 5 | 27 |
+| 90d | 2026-09-20 | 1 | 52 | 0 | 30 | 9 | 52 |
+| last180d | 2026-06-22 | 7 | 235 | 0 | 74 | 16 | 226 |
+| 360d | 2025-12-24 | 17 | 500 | 0 | 162 | 32 | 510 |
+| last720d | 2024-12-29 | 30 | 635 | 0 | 338 | 85 | 637 |
 
 ## Release assets
 
@@ -82,6 +82,25 @@ Lowest-scoring checks:
 | [just-1.59.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-x86_64-unknown-linux-musl.tar.gz) | 2.5 MiB | `native/linux/x64/musl` |
 | [SHA256SUMS](https://github.com/casey/just/releases/download/1.59.0/SHA256SUMS) | 1.2 KiB | `other` |
 
+## Distribution status
+
+Reported by **144** distros on [repology.org](https://repology.org/project/just). **64** are ✅ on the latest upstream release, **64** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.59.0` | ✅ latest |
+| Debian 14 | `1.59.0` | ✅ latest |
+| Debian 13 | `1.40.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.45.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.21.0` | ⚠️ outdated |
+| Arch | `1.59.0` | ✅ latest |
+| Homebrew | `1.59.0` | ✅ latest |
+| Fedora rawhide | `1.59.0` | ✅ latest |
+| Nix unstable | `1.59.0` | ✅ latest |
+| Void | `1.59.0` | ✅ latest |
+| Alpine edge | `1.59.0` | ✅ latest |
+| openSUSE Tumbleweed | `1.59.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for just lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `just` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -91,4 +110,4 @@ Install metadata for just lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:21:17Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:04:37Z._
