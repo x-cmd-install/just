@@ -14,14 +14,14 @@ x install just
 
 ## Code insight
 
-Total: **62,363** lines of code across **296** files in the top 5 languages.
+Total: **65,041** lines of code across **308** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 61,575 | 117 | 5,624 | 281 |
+| Rust | 64,254 | 117 | 5,867 | 293 |
 | Bash | 330 | 6 | 57 | 5 |
 | Sh | 166 | 12 | 36 | 2 |
-| Toml | 147 | 3 | 20 | 7 |
+| Toml | 146 | 3 | 20 | 7 |
 | Css | 58 | 1 | 10 | 1 |
 
 ## OpenSSF Scorecard
@@ -42,64 +42,45 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `1.59.0` (2026-10-15)
-- **Last commit**: 2026-12-16
+- **Latest**: `1.60.0` (2026-12-20)
+- **Last commit**: 2026-12-20
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 37,140 · **Forks**: 974 · **Open issues**: 1,507 · **Contributors**: 212
+- **Stars**: 37,145 · **Forks**: 975 · **Open issues**: 1,507 · **Contributors**: 212
 
 ## Totals (cumulative)
 
-- **Releases**: 147 · **Merged PRs**: 1849 · **Open PRs**: 0 · **Closed issues**: 1337 · **Open issues**: 170 · **Commits**: 2031
+- **Releases**: 148 · **Merged PRs**: 1856 · **Open PRs**: 0 · **Closed issues**: 1339 · **Open issues**: 168 · **Commits**: 2038
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 14 | 0 | 7 | 0 | 14 |
-| last60d | 2026-10-20 | 0 | 26 | 0 | 11 | 5 | 27 |
-| 90d | 2026-09-20 | 1 | 52 | 0 | 30 | 9 | 52 |
-| last180d | 2026-06-22 | 7 | 235 | 0 | 74 | 16 | 226 |
-| 360d | 2025-12-24 | 17 | 500 | 0 | 162 | 32 | 510 |
-| last720d | 2024-12-29 | 30 | 635 | 0 | 338 | 85 | 637 |
+| 30d | 2026-11-20 | 1 | 21 | 0 | 7 | 0 | 21 |
+| last60d | 2026-10-21 | 1 | 33 | 0 | 11 | 4 | 33 |
+| 90d | 2026-09-21 | 2 | 56 | 0 | 31 | 8 | 48 |
+| last180d | 2026-06-23 | 8 | 227 | 0 | 74 | 15 | 192 |
+| 360d | 2025-12-25 | 18 | 507 | 0 | 163 | 31 | 506 |
+| last720d | 2024-12-30 | 31 | 642 | 0 | 339 | 84 | 644 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [CHANGELOG.md](https://github.com/casey/just/releases/download/1.59.0/CHANGELOG.md) | 208.5 KiB | `other` |
-| [just-1.59.0-aarch64-apple-darwin.tar.gz](https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-aarch64-apple-darwin.tar.gz) | 2.1 MiB | `native/darwin/arm64` |
-| [just-1.59.0-aarch64-pc-windows-msvc.zip](https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-aarch64-pc-windows-msvc.zip) | 2.0 MiB | `native/win/arm64` |
-| [just-1.59.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-aarch64-unknown-linux-musl.tar.gz) | 2.2 MiB | `native/linux/arm64/musl` |
-| [just-1.59.0-arm-unknown-linux-musleabihf.tar.gz](https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-arm-unknown-linux-musleabihf.tar.gz) | 2.3 MiB | `native/linux/arm/musl` |
-| [just-1.59.0-armv7-unknown-linux-musleabihf.tar.gz](https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-armv7-unknown-linux-musleabihf.tar.gz) | 2.3 MiB | `native/linux/arm/musl` |
-| [just-1.59.0-loongarch64-unknown-linux-musl.tar.gz](https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-loongarch64-unknown-linux-musl.tar.gz) | 2.3 MiB | `native/unknown` |
-| [just-1.59.0-riscv64gc-unknown-linux-musl.tar.gz](https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-riscv64gc-unknown-linux-musl.tar.gz) | 2.3 MiB | `native/linux/riscv64/musl` |
-| [just-1.59.0-x86_64-apple-darwin.tar.gz](https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-x86_64-apple-darwin.tar.gz) | 2.2 MiB | `native/darwin/x64` |
-| [just-1.59.0-x86_64-pc-windows-msvc.zip](https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-x86_64-pc-windows-msvc.zip) | 2.2 MiB | `native/win/x64` |
-| [just-1.59.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-x86_64-unknown-linux-musl.tar.gz) | 2.5 MiB | `native/linux/x64/musl` |
-| [SHA256SUMS](https://github.com/casey/just/releases/download/1.59.0/SHA256SUMS) | 1.2 KiB | `other` |
-
-## Distribution status
-
-Reported by **144** distros on [repology.org](https://repology.org/project/just). **64** are ✅ on the latest upstream release, **64** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.59.0` | ✅ latest |
-| Debian 14 | `1.59.0` | ✅ latest |
-| Debian 13 | `1.40.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.45.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.21.0` | ⚠️ outdated |
-| Arch | `1.59.0` | ✅ latest |
-| Homebrew | `1.59.0` | ✅ latest |
-| Fedora rawhide | `1.59.0` | ✅ latest |
-| Nix unstable | `1.59.0` | ✅ latest |
-| Void | `1.59.0` | ✅ latest |
-| Alpine edge | `1.59.0` | ✅ latest |
-| openSUSE Tumbleweed | `1.59.0` | ✅ latest |
+| [CHANGELOG.md](https://github.com/casey/just/releases/download/1.60.0/CHANGELOG.md) | 213.8 KiB | `other` |
+| [just-1.60.0-aarch64-apple-darwin.tar.gz](https://github.com/casey/just/releases/download/1.60.0/just-1.60.0-aarch64-apple-darwin.tar.gz) | 2.3 MiB | `native/darwin/arm64` |
+| [just-1.60.0-aarch64-pc-windows-msvc.zip](https://github.com/casey/just/releases/download/1.60.0/just-1.60.0-aarch64-pc-windows-msvc.zip) | 2.2 MiB | `native/win/arm64` |
+| [just-1.60.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/casey/just/releases/download/1.60.0/just-1.60.0-aarch64-unknown-linux-musl.tar.gz) | 2.4 MiB | `native/linux/arm64/musl` |
+| [just-1.60.0-arm-unknown-linux-musleabihf.tar.gz](https://github.com/casey/just/releases/download/1.60.0/just-1.60.0-arm-unknown-linux-musleabihf.tar.gz) | 2.5 MiB | `native/linux/arm/musl` |
+| [just-1.60.0-armv7-unknown-linux-musleabihf.tar.gz](https://github.com/casey/just/releases/download/1.60.0/just-1.60.0-armv7-unknown-linux-musleabihf.tar.gz) | 2.5 MiB | `native/linux/arm/musl` |
+| [just-1.60.0-loongarch64-unknown-linux-musl.tar.gz](https://github.com/casey/just/releases/download/1.60.0/just-1.60.0-loongarch64-unknown-linux-musl.tar.gz) | 2.4 MiB | `native/unknown` |
+| [just-1.60.0-riscv64gc-unknown-linux-musl.tar.gz](https://github.com/casey/just/releases/download/1.60.0/just-1.60.0-riscv64gc-unknown-linux-musl.tar.gz) | 2.5 MiB | `native/linux/riscv64/musl` |
+| [just-1.60.0-x86_64-apple-darwin.tar.gz](https://github.com/casey/just/releases/download/1.60.0/just-1.60.0-x86_64-apple-darwin.tar.gz) | 2.5 MiB | `native/darwin/x64` |
+| [just-1.60.0-x86_64-pc-windows-msvc.zip](https://github.com/casey/just/releases/download/1.60.0/just-1.60.0-x86_64-pc-windows-msvc.zip) | 2.4 MiB | `native/win/x64` |
+| [just-1.60.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/casey/just/releases/download/1.60.0/just-1.60.0-x86_64-unknown-linux-musl.tar.gz) | 2.7 MiB | `native/linux/x64/musl` |
+| [SHA256SUMS](https://github.com/casey/just/releases/download/1.60.0/SHA256SUMS) | 1.2 KiB | `other` |
 
 ## Improve this data
 
@@ -110,4 +91,4 @@ Install metadata for just lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:04:37Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:48:28Z._
