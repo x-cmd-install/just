@@ -14,11 +14,11 @@ x install just
 
 ## Code insight
 
-Total: **65,041** lines of code across **308** files in the top 5 languages.
+Total: **65,035** lines of code across **308** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 64,254 | 117 | 5,867 | 293 |
+| Rust | 64,248 | 117 | 5,867 | 293 |
 | Bash | 330 | 6 | 57 | 5 |
 | Sh | 166 | 12 | 36 | 2 |
 | Toml | 146 | 3 | 20 | 7 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.60.0` (2026-12-20)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-22
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 37,163 · **Forks**: 975 · **Open issues**: 1,507 · **Contributors**: 212
+- **Stars**: 37,178 · **Forks**: 910 · **Open issues**: 1,508 · **Contributors**: 212
 
 ## Totals (cumulative)
 
-- **Releases**: 148 · **Merged PRs**: 1856 · **Open PRs**: 0 · **Closed issues**: 1339 · **Open issues**: 168 · **Commits**: 2038
+- **Releases**: 148 · **Merged PRs**: 1858 · **Open PRs**: 0 · **Closed issues**: 1340 · **Open issues**: 168 · **Commits**: 2040
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 21 | 0 | 7 | 0 | 21 |
-| last60d | 2026-10-22 | 1 | 33 | 0 | 11 | 4 | 33 |
-| 90d | 2026-09-22 | 2 | 55 | 0 | 31 | 8 | 48 |
-| last180d | 2026-06-24 | 7 | 222 | 0 | 74 | 15 | 192 |
-| 360d | 2025-12-26 | 18 | 507 | 0 | 163 | 31 | 506 |
-| last720d | 2024-12-31 | 31 | 642 | 0 | 338 | 84 | 644 |
+| 30d | 2026-11-22 | 1 | 23 | 0 | 8 | 0 | 23 |
+| last60d | 2026-10-23 | 1 | 35 | 0 | 12 | 4 | 35 |
+| 90d | 2026-09-23 | 2 | 57 | 0 | 31 | 8 | 50 |
+| last180d | 2026-06-25 | 7 | 221 | 0 | 75 | 15 | 194 |
+| 360d | 2025-12-27 | 18 | 508 | 0 | 164 | 31 | 508 |
+| last720d | 2025-01-01 | 31 | 644 | 0 | 339 | 84 | 646 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for just lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:12:11Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:04:08Z._
