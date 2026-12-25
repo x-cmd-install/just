@@ -14,15 +14,15 @@ x install just
 
 ## Code insight
 
-Total: **65,452** lines of code across **308** files in the top 5 languages.
+Total: **65,500** lines of code across **307** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 64,665 | 118 | 5,920 | 293 |
+| Rust | 64,733 | 118 | 5,930 | 293 |
 | Bash | 330 | 6 | 57 | 5 |
 | Sh | 166 | 12 | 36 | 2 |
-| Toml | 146 | 3 | 20 | 7 |
-| Css | 58 | 1 | 10 | 1 |
+| Toml | 133 | 3 | 17 | 6 |
+| Nix | 56 | 0 | 12 | 1 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.60.0` (2026-12-20)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-25
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 37,196 · **Forks**: 909 · **Open issues**: 1,510 · **Contributors**: 212
+- **Stars**: 37,218 · **Forks**: 909 · **Open issues**: 1,510 · **Contributors**: 212
 
 ## Totals (cumulative)
 
-- **Releases**: 148 · **Merged PRs**: 1862 · **Open PRs**: 0 · **Closed issues**: 1342 · **Open issues**: 168 · **Commits**: 2044
+- **Releases**: 148 · **Merged PRs**: 1865 · **Open PRs**: 0 · **Closed issues**: 1343 · **Open issues**: 167 · **Commits**: 2047
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 27 | 0 | 8 | 0 | 27 |
-| last60d | 2026-10-25 | 1 | 39 | 0 | 13 | 4 | 39 |
-| 90d | 2026-09-25 | 2 | 58 | 0 | 32 | 8 | 54 |
-| last180d | 2026-06-27 | 7 | 213 | 0 | 76 | 15 | 198 |
-| 360d | 2025-12-29 | 18 | 507 | 0 | 165 | 31 | 512 |
-| last720d | 2025-01-03 | 31 | 646 | 0 | 339 | 83 | 649 |
+| 30d | 2026-11-25 | 1 | 30 | 0 | 7 | 0 | 30 |
+| last60d | 2026-10-26 | 1 | 42 | 0 | 13 | 4 | 42 |
+| 90d | 2026-09-26 | 2 | 58 | 0 | 31 | 8 | 57 |
+| last180d | 2026-06-28 | 7 | 216 | 0 | 76 | 15 | 201 |
+| 360d | 2025-12-30 | 18 | 509 | 0 | 165 | 31 | 515 |
+| last720d | 2025-01-04 | 31 | 649 | 0 | 340 | 82 | 651 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for just lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:40:31Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:59:18Z._
