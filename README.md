@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 37,219 · **Forks**: 906 · **Open issues**: 1,510 · **Contributors**: 212
+- **Stars**: 37,225 · **Forks**: 908 · **Open issues**: 1,510 · **Contributors**: 212
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 1 | 31 | 0 | 7 | 0 | 31 |
-| last60d | 2026-10-27 | 1 | 42 | 0 | 13 | 4 | 43 |
-| 90d | 2026-09-27 | 2 | 58 | 0 | 28 | 8 | 58 |
-| last180d | 2026-06-29 | 7 | 205 | 0 | 77 | 14 | 202 |
-| 360d | 2025-12-31 | 18 | 506 | 0 | 163 | 30 | 516 |
-| last720d | 2025-01-05 | 31 | 650 | 0 | 341 | 81 | 652 |
+| 30d | 2026-11-27 | 1 | 31 | 0 | 7 | 0 | 31 |
+| last60d | 2026-10-28 | 1 | 42 | 0 | 13 | 3 | 43 |
+| 90d | 2026-09-28 | 2 | 58 | 0 | 27 | 7 | 58 |
+| last180d | 2026-06-30 | 6 | 199 | 0 | 76 | 14 | 202 |
+| 360d | 2026-01-01 | 18 | 506 | 0 | 163 | 30 | 516 |
+| last720d | 2025-01-06 | 31 | 650 | 0 | 341 | 81 | 652 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for just lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:33:59Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:25:19Z._
